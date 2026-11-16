@@ -62,9 +62,15 @@
     swatch.style.setProperty('--bead-hi', tone.light);
     card.appendChild(swatch);
 
+    // The name is the link to the colour's own page; the code stays plain so
+    // the card can be read and copied without leaving the page.
     var name = document.createElement('h3');
     name.className = 'name';
-    name.textContent = record.name;
+    var link = document.createElement('a');
+    link.href = record.url;
+    link.rel = 'noopener';
+    link.textContent = record.name;
+    name.appendChild(link);
     card.appendChild(name);
 
     var meta = document.createElement('p');

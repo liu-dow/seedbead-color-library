@@ -43,8 +43,28 @@ lookup table that happens to be an array.
 | `finish` | enum | `opaque` | One of `opaque`, `matte`, `metallic`, `luster`, `transparent`. |
 | `photo` | boolean | `true` | Whether the source chart shows a credited product photograph. |
 | `photoCredit` | string? | `MIYUKI` | Present **only** when `photo` is `true`. |
+| `url` | string | `https://seedbeadpattern.com/colors/miyuki-db-0010` | The colour's own page on the source site. Derived from `id` by a fixed rule; see below. |
 
 There is deliberately no `hex` field. See [rendering.md](rendering.md#colour-resolution).
+
+## Per-colour pages
+
+The chart publishes one page per colour, and the slug is exactly the `id` used
+here — which is why `id` is `brand` + `code` rather than a sequential integer:
+
+```
+https://seedbeadpattern.com/colors/{id}
+
+DB-0010    → miyuki-db-0010    → https://seedbeadpattern.com/colors/miyuki-db-0010
+TR-11-55D  → toho-tr-11-55d    → https://seedbeadpattern.com/colors/toho-tr-11-55d
+```
+
+`url` is stored on every record rather than composed at render time, for two
+reasons: a consumer that only reads the JSON still gets a working link, and the
+rule can be validated against the stored value instead of assumed. Verified
+against the live site — a real code returns its page, an invented one returns
+404 — but the prefix is the one part that would break if the site ever
+restructures, and a stored field makes that breakage visible in one diff.
 
 ## Code namespaces
 
@@ -117,6 +137,7 @@ almost every transcription slip.
 - `colors.length === meta.total`
 - `id` values are unique, and `id === brand.toLowerCase() + '-' + code.toLowerCase()`
 - `code` is unique within a `catalogue`
+- `url === 'https://seedbeadpattern.com/colors/' + id`
 - `finish` is one of the five known ids
 - `photoCredit` is present if and only if `photo` is `true`
 - Per-finish counts in `finishes`, and per-catalogue counts in `meta.catalogues`,

@@ -13,7 +13,7 @@ page
 │  └─ grid                   auto-fill columns, 146px minimum
 │     └─ card
 │        ├─ swatch           circle, aspect-ratio 1:1, two-stop radial gradient
-│        ├─ name             colour label, up to two lines
+│        ├─ name             colour label, up to two lines, links to the colour page
 │        ├─ meta             brand · code
 │        └─ badge            photo credit, only when a photograph exists
 └─ footer                    the approximation disclaimer
@@ -23,6 +23,12 @@ Sections, not a flat list. A flat list would need a sort control, and every sort
 control is an argument about whether `Opaque black` belongs next to `Metallic
 charcoal` because both are dark. Grouping by finish answers that question once,
 up front, and never has to be re-argued.
+
+Each card's name links to that colour's own page on the source chart. It is the
+cheapest useful thing an index can do: the grid answers "what does this look
+like", the link answers "tell me more", and neither has to duplicate the other.
+The code stays as plain text, so it can still be read and copied without
+navigating away — which is the one thing people actually do with a code.
 
 ## Colour resolution
 
