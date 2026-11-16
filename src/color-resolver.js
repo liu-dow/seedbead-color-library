@@ -187,9 +187,14 @@
     var sat = clamp(base[1] * tweak.s, 0, 100);
     var light = clamp(base[2] + tweak.l, 4, 97);
 
+    // Near-white colours cannot produce a lighter highlight, so the sphere is
+    // built downward instead: a shaded rim rather than a bright core. Without
+    // this, every white and ivory bead renders as a flat disc.
+    var highlight = light + 22 > 97 ? light - 14 : light + 22;
+
     return {
       base: css(hue, sat, light, tweak.a),
-      light: css(hue, sat, clamp(light + 22, 0, 97), Math.min(1, tweak.a + 0.25)),
+      light: css(hue, sat, clamp(highlight, 2, 97), Math.min(1, tweak.a + 0.25)),
       hue: hue,
       finish: FINISH[finish] ? finish : 'opaque'
     };

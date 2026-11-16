@@ -221,7 +221,11 @@ body {
 
 /* --- swatch ---------------------------------------------------------------- */
 
+/* Defaults keep an unknown code visible as neutral glass instead of an empty
+   box; assets/bead-colors.css overrides both properties per colour code. */
 .swatch {
+  --bead: hsl(210, 6%, 82%);
+  --bead-hi: hsl(210, 6%, 94%);
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;

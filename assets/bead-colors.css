@@ -1,0 +1,232 @@
+/* ---------------------------------------------------------------------------
+   Bead Colour Library — palette sheet
+
+   Generated from data/bead-colors.json and src/color-resolver.js.
+   Do not edit by hand; run `node scripts/build-colors-css.js` instead.
+
+   206 colours. Each rule sets two custom properties:
+     --bead      base colour, carrying alpha for transparent glass
+     --bead-hi   highlight used by the radial gradient
+
+   Use by code, either on an element or as a class:
+     <span data-code="DB-0010"></span>
+     <span class="bead-DB-0010"></span>
+
+   These are approximations synthesised from colour names, not measurements.
+   --------------------------------------------------------------------------- */
+
+/* Opaque — 102 */
+[data-code="DB-0010"], .bead-DB-0010 { --bead: hsl(0, 0%, 9%); --bead-hi: hsl(0, 0%, 31%); }
+[data-code="DB-0200"], .bead-DB-0200 { --bead: hsl(0, 0%, 97%); --bead-hi: hsl(0, 0%, 83%); }
+[data-code="DB-0721"], .bead-DB-0721 { --bead: hsl(55, 85%, 65%); --bead-hi: hsl(55, 85%, 87%); }
+[data-code="DB-0722"], .bead-DB-0722 { --bead: hsl(28, 80%, 55%); --bead-hi: hsl(28, 80%, 77%); }
+[data-code="DB-0723"], .bead-DB-0723 { --bead: hsl(350, 65%, 45%); --bead-hi: hsl(350, 65%, 67%); }
+[data-code="DB-0724"], .bead-DB-0724 { --bead: hsl(110, 45%, 40%); --bead-hi: hsl(110, 45%, 62%); }
+[data-code="DB-0725"], .bead-DB-0725 { --bead: hsl(200, 70%, 72%); --bead-hi: hsl(200, 70%, 94%); }
+[data-code="DB-0726"], .bead-DB-0726 { --bead: hsl(235, 55%, 30%); --bead-hi: hsl(235, 55%, 52%); }
+[data-code="DB-0727"], .bead-DB-0727 { --bead: hsl(5, 75%, 48%); --bead-hi: hsl(5, 75%, 70%); }
+[data-code="DB-0728"], .bead-DB-0728 { --bead: hsl(310, 25%, 62%); --bead-hi: hsl(310, 25%, 84%); }
+[data-code="DB-0729"], .bead-DB-0729 { --bead: hsl(180, 60%, 55%); --bead-hi: hsl(180, 60%, 77%); }
+[data-code="DB-0730"], .bead-DB-0730 { --bead: hsl(220, 55%, 65%); --bead-hi: hsl(220, 55%, 87%); }
+[data-code="DB-0731"], .bead-DB-0731 { --bead: hsl(210, 8%, 52%); --bead-hi: hsl(210, 8%, 74%); }
+[data-code="DB-0732"], .bead-DB-0732 { --bead: hsl(45, 45%, 90%); --bead-hi: hsl(45, 45%, 76%); }
+[data-code="DB-0733"], .bead-DB-0733 { --bead: hsl(85, 70%, 55%); --bead-hi: hsl(85, 70%, 77%); }
+[data-code="DB-0734"], .bead-DB-0734 { --bead: hsl(22, 40%, 22%); --bead-hi: hsl(22, 40%, 44%); }
+[data-code="DB-0735"], .bead-DB-0735 { --bead: hsl(22, 38%, 32%); --bead-hi: hsl(22, 38%, 54%); }
+[data-code="DB-1131"], .bead-DB-1131 { --bead: hsl(40, 45%, 78%); --bead-hi: hsl(40, 45%, 64%); }
+[data-code="DB-1132"], .bead-DB-1132 { --bead: hsl(35, 80%, 55%); --bead-hi: hsl(35, 80%, 77%); }
+[data-code="DB-1133"], .bead-DB-1133 { --bead: hsl(22, 80%, 55%); --bead-hi: hsl(22, 80%, 77%); }
+[data-code="DB-1134"], .bead-DB-1134 { --bead: hsl(10, 50%, 30%); --bead-hi: hsl(10, 50%, 52%); }
+[data-code="DB-1135"], .bead-DB-1135 { --bead: hsl(95, 30%, 40%); --bead-hi: hsl(95, 30%, 62%); }
+[data-code="DB-1136"], .bead-DB-1136 { --bead: hsl(185, 55%, 60%); --bead-hi: hsl(185, 55%, 82%); }
+[data-code="DB-1137"], .bead-DB-1137 { --bead: hsl(240, 55%, 68%); --bead-hi: hsl(240, 55%, 90%); }
+[data-code="DB-1138"], .bead-DB-1138 { --bead: hsl(225, 70%, 45%); --bead-hi: hsl(225, 70%, 67%); }
+[data-code="DB-1139"], .bead-DB-1139 { --bead: hsl(210, 6%, 55%); --bead-hi: hsl(210, 6%, 77%); }
+[data-code="DB-2101"], .bead-DB-2101 { --bead: hsl(48, 70%, 72%); --bead-hi: hsl(48, 70%, 94%); }
+[data-code="DB-2102"], .bead-DB-2102 { --bead: hsl(40, 70%, 55%); --bead-hi: hsl(40, 70%, 77%); }
+[data-code="DB-2103"], .bead-DB-2103 { --bead: hsl(40, 80%, 55%); --bead-hi: hsl(40, 80%, 77%); }
+[data-code="DB-2104"], .bead-DB-2104 { --bead: hsl(22, 80%, 55%); --bead-hi: hsl(22, 80%, 77%); }
+[data-code="DB-2105"], .bead-DB-2105 { --bead: hsl(30, 15%, 55%); --bead-hi: hsl(30, 15%, 77%); }
+[data-code="DB-2106"], .bead-DB-2106 { --bead: hsl(35, 60%, 48%); --bead-hi: hsl(35, 60%, 70%); }
+[data-code="DB-2107"], .bead-DB-2107 { --bead: hsl(32, 50%, 50%); --bead-hi: hsl(32, 50%, 72%); }
+[data-code="DB-2108"], .bead-DB-2108 { --bead: hsl(38, 75%, 52%); --bead-hi: hsl(38, 75%, 74%); }
+[data-code="DB-2109"], .bead-DB-2109 { --bead: hsl(30, 45%, 45%); --bead-hi: hsl(30, 45%, 67%); }
+[data-code="DB-2111"], .bead-DB-2111 { --bead: hsl(25, 60%, 72%); --bead-hi: hsl(25, 60%, 94%); }
+[data-code="DB-2112"], .bead-DB-2112 { --bead: hsl(15, 65%, 62%); --bead-hi: hsl(15, 65%, 84%); }
+[data-code="DB-2113"], .bead-DB-2113 { --bead: hsl(345, 35%, 78%); --bead-hi: hsl(345, 35%, 64%); }
+[data-code="DB-2114"], .bead-DB-2114 { --bead: hsl(350, 55%, 55%); --bead-hi: hsl(350, 55%, 77%); }
+[data-code="DB-2115"], .bead-DB-2115 { --bead: hsl(10, 65%, 68%); --bead-hi: hsl(10, 65%, 90%); }
+[data-code="DB-2116"], .bead-DB-2116 { --bead: hsl(335, 60%, 72%); --bead-hi: hsl(335, 60%, 94%); }
+[data-code="DB-2117"], .bead-DB-2117 { --bead: hsl(345, 40%, 62%); --bead-hi: hsl(345, 40%, 84%); }
+[data-code="DB-2118"], .bead-DB-2118 { --bead: hsl(335, 50%, 40%); --bead-hi: hsl(335, 50%, 62%); }
+[data-code="DB-2119"], .bead-DB-2119 { --bead: hsl(350, 50%, 32%); --bead-hi: hsl(350, 50%, 54%); }
+[data-code="DB-2120"], .bead-DB-2120 { --bead: hsl(10, 50%, 30%); --bead-hi: hsl(10, 50%, 52%); }
+[data-code="DB-2121"], .bead-DB-2121 { --bead: hsl(80, 65%, 50%); --bead-hi: hsl(80, 65%, 72%); }
+[data-code="DB-2122"], .bead-DB-2122 { --bead: hsl(185, 55%, 60%); --bead-hi: hsl(185, 55%, 82%); }
+[data-code="DB-2123"], .bead-DB-2123 { --bead: hsl(100, 18%, 62%); --bead-hi: hsl(100, 18%, 84%); }
+[data-code="DB-2124"], .bead-DB-2124 { --bead: hsl(65, 30%, 55%); --bead-hi: hsl(65, 30%, 77%); }
+[data-code="DB-2125"], .bead-DB-2125 { --bead: hsl(160, 40%, 75%); --bead-hi: hsl(160, 40%, 97%); }
+[data-code="DB-2126"], .bead-DB-2126 { --bead: hsl(110, 45%, 40%); --bead-hi: hsl(110, 45%, 62%); }
+[data-code="DB-2127"], .bead-DB-2127 { --bead: hsl(165, 35%, 45%); --bead-hi: hsl(165, 35%, 67%); }
+[data-code="DB-2128"], .bead-DB-2128 { --bead: hsl(200, 70%, 72%); --bead-hi: hsl(200, 70%, 94%); }
+[data-code="DB-2129"], .bead-DB-2129 { --bead: hsl(210, 6%, 55%); --bead-hi: hsl(210, 6%, 77%); }
+[data-code="DB-2130"], .bead-DB-2130 { --bead: hsl(180, 60%, 55%); --bead-hi: hsl(180, 60%, 77%); }
+[data-code="DB-2131"], .bead-DB-2131 { --bead: hsl(182, 55%, 38%); --bead-hi: hsl(182, 55%, 60%); }
+[data-code="DB-2132"], .bead-DB-2132 { --bead: hsl(210, 30%, 52%); --bead-hi: hsl(210, 30%, 74%); }
+[data-code="DB-2133"], .bead-DB-2133 { --bead: hsl(215, 35%, 48%); --bead-hi: hsl(215, 35%, 70%); }
+[data-code="DB-2134"], .bead-DB-2134 { --bead: hsl(205, 60%, 38%); --bead-hi: hsl(205, 60%, 60%); }
+[data-code="DB-2135"], .bead-DB-2135 { --bead: hsl(195, 65%, 48%); --bead-hi: hsl(195, 65%, 70%); }
+[data-code="DB-2136"], .bead-DB-2136 { --bead: hsl(270, 40%, 68%); --bead-hi: hsl(270, 40%, 90%); }
+[data-code="DB-2137"], .bead-DB-2137 { --bead: hsl(10, 35%, 38%); --bead-hi: hsl(10, 35%, 60%); }
+[data-code="DB-2138"], .bead-DB-2138 { --bead: hsl(265, 50%, 78%); --bead-hi: hsl(265, 50%, 64%); }
+[data-code="DB-2139"], .bead-DB-2139 { --bead: hsl(320, 40%, 42%); --bead-hi: hsl(320, 40%, 64%); }
+[data-code="DB-2140"], .bead-DB-2140 { --bead: hsl(275, 45%, 55%); --bead-hi: hsl(275, 45%, 77%); }
+[data-code="DB-2141"], .bead-DB-2141 { --bead: hsl(35, 70%, 55%); --bead-hi: hsl(35, 70%, 77%); }
+[data-code="DB-2142"], .bead-DB-2142 { --bead: hsl(22, 38%, 32%); --bead-hi: hsl(22, 38%, 54%); }
+[data-code="DB-2143"], .bead-DB-2143 { --bead: hsl(220, 55%, 18%); --bead-hi: hsl(220, 55%, 40%); }
+[data-code="DB-2144"], .bead-DB-2144 { --bead: hsl(215, 55%, 26%); --bead-hi: hsl(215, 55%, 48%); }
+[data-code="DB-2351"], .bead-DB-2351 { --bead: hsl(40, 30%, 82%); --bead-hi: hsl(40, 30%, 68%); }
+[data-code="DB-2352"], .bead-DB-2352 { --bead: hsl(15, 60%, 40%); --bead-hi: hsl(15, 60%, 62%); }
+[data-code="DB-2353"], .bead-DB-2353 { --bead: hsl(320, 30%, 32%); --bead-hi: hsl(320, 30%, 54%); }
+[data-code="DB-2354"], .bead-DB-2354 { --bead: hsl(345, 55%, 28%); --bead-hi: hsl(345, 55%, 50%); }
+[data-code="DB-2355"], .bead-DB-2355 { --bead: hsl(285, 40%, 40%); --bead-hi: hsl(285, 40%, 62%); }
+[data-code="DB-2356"], .bead-DB-2356 { --bead: hsl(210, 6%, 72%); --bead-hi: hsl(210, 6%, 94%); }
+[data-code="DB-2357"], .bead-DB-2357 { --bead: hsl(80, 35%, 40%); --bead-hi: hsl(80, 35%, 62%); }
+[data-code="DB-2358"], .bead-DB-2358 { --bead: hsl(210, 6%, 42%); --bead-hi: hsl(210, 6%, 64%); }
+[data-code="DB-2359"], .bead-DB-2359 { --bead: hsl(285, 45%, 55%); --bead-hi: hsl(285, 45%, 77%); }
+[data-code="DB-2360"], .bead-DB-2360 { --bead: hsl(300, 30%, 25%); --bead-hi: hsl(300, 30%, 47%); }
+[data-code="DB-2361"], .bead-DB-2361 { --bead: hsl(350, 25%, 55%); --bead-hi: hsl(350, 25%, 77%); }
+[data-code="DB-2362"], .bead-DB-2362 { --bead: hsl(40, 45%, 78%); --bead-hi: hsl(40, 45%, 64%); }
+[data-code="DB-2363"], .bead-DB-2363 { --bead: hsl(350, 28%, 68%); --bead-hi: hsl(350, 28%, 90%); }
+[data-code="DB-2364"], .bead-DB-2364 { --bead: hsl(32, 38%, 68%); --bead-hi: hsl(32, 38%, 90%); }
+[data-code="DB-2365"], .bead-DB-2365 { --bead: hsl(210, 10%, 35%); --bead-hi: hsl(210, 10%, 57%); }
+[data-code="DB-2366"], .bead-DB-2366 { --bead: hsl(210, 8%, 80%); --bead-hi: hsl(210, 8%, 66%); }
+[data-code="DB-2367"], .bead-DB-2367 { --bead: hsl(210, 8%, 52%); --bead-hi: hsl(210, 8%, 74%); }
+[data-code="DB-2368"], .bead-DB-2368 { --bead: hsl(210, 7%, 28%); --bead-hi: hsl(210, 7%, 50%); }
+[data-code="TR-11-41"], .bead-TR-11-41 { --bead: hsl(0, 0%, 97%); --bead-hi: hsl(0, 0%, 83%); }
+[data-code="TR-11-49"], .bead-TR-11-49 { --bead: hsl(0, 0%, 9%); --bead-hi: hsl(0, 0%, 31%); }
+[data-code="TR-11-45"], .bead-TR-11-45 { --bead: hsl(0, 70%, 45%); --bead-hi: hsl(0, 70%, 67%); }
+[data-code="TR-11-48"], .bead-TR-11-48 { --bead: hsl(215, 65%, 50%); --bead-hi: hsl(215, 65%, 72%); }
+[data-code="TR-11-47"], .bead-TR-11-47 { --bead: hsl(130, 45%, 38%); --bead-hi: hsl(130, 45%, 60%); }
+[data-code="TR-11-42"], .bead-TR-11-42 { --bead: hsl(50, 80%, 60%); --bead-hi: hsl(50, 80%, 82%); }
+[data-code="TR-11-43"], .bead-TR-11-43 { --bead: hsl(200, 65%, 62%); --bead-hi: hsl(200, 65%, 84%); }
+[data-code="TR-11-44"], .bead-TR-11-44 { --bead: hsl(85, 70%, 55%); --bead-hi: hsl(85, 70%, 77%); }
+[data-code="TR-11-46"], .bead-TR-11-46 { --bead: hsl(25, 40%, 32%); --bead-hi: hsl(25, 40%, 54%); }
+[data-code="TR-11-50"], .bead-TR-11-50 { --bead: hsl(28, 80%, 55%); --bead-hi: hsl(28, 80%, 77%); }
+[data-code="TR-11-51"], .bead-TR-11-51 { --bead: hsl(45, 35%, 94%); --bead-hi: hsl(45, 35%, 80%); }
+[data-code="TR-11-52"], .bead-TR-11-52 { --bead: hsl(310, 25%, 62%); --bead-hi: hsl(310, 25%, 84%); }
+[data-code="TR-11-53"], .bead-TR-11-53 { --bead: hsl(210, 6%, 55%); --bead-hi: hsl(210, 6%, 77%); }
+[data-code="TR-11-55"], .bead-TR-11-55 { --bead: hsl(180, 60%, 55%); --bead-hi: hsl(180, 60%, 77%); }
+[data-code="TR-11-55D"], .bead-TR-11-55D { --bead: hsl(180, 60%, 55%); --bead-hi: hsl(180, 60%, 77%); }
+
+/* Matte — 30 */
+[data-code="DB-0301"], .bead-DB-0301 { --bead: hsl(210, 11%, 52%); --bead-hi: hsl(210, 11%, 74%); }
+[data-code="DB-0310"], .bead-DB-0310 { --bead: hsl(210, 6%, 35%); --bead-hi: hsl(210, 6%, 57%); }
+[data-code="DB-0741"], .bead-DB-0741 { --bead: hsl(200, 21%, 97%); --bead-hi: hsl(200, 21%, 83%); }
+[data-code="DB-0742"], .bead-DB-0742 { --bead: hsl(35, 57%, 62%); --bead-hi: hsl(35, 57%, 84%); }
+[data-code="DB-0745"], .bead-DB-0745 { --bead: hsl(350, 53%, 52%); --bead-hi: hsl(350, 53%, 74%); }
+[data-code="DB-0746"], .bead-DB-0746 { --bead: hsl(150, 45%, 42%); --bead-hi: hsl(150, 45%, 64%); }
+[data-code="DB-0751"], .bead-DB-0751 { --bead: hsl(55, 70%, 72%); --bead-hi: hsl(55, 70%, 94%); }
+[data-code="DB-0752"], .bead-DB-0752 { --bead: hsl(28, 66%, 62%); --bead-hi: hsl(28, 66%, 84%); }
+[data-code="DB-0755"], .bead-DB-0755 { --bead: hsl(200, 57%, 79%); --bead-hi: hsl(200, 57%, 65%); }
+[data-code="DB-0756"], .bead-DB-0756 { --bead: hsl(235, 45%, 37%); --bead-hi: hsl(235, 45%, 59%); }
+[data-code="DB-0757"], .bead-DB-0757 { --bead: hsl(5, 61%, 55%); --bead-hi: hsl(5, 61%, 77%); }
+[data-code="DB-0760"], .bead-DB-0760 { --bead: hsl(220, 45%, 72%); --bead-hi: hsl(220, 45%, 94%); }
+[data-code="DB-0762"], .bead-DB-0762 { --bead: hsl(45, 37%, 97%); --bead-hi: hsl(45, 37%, 83%); }
+[data-code="DB-0766"], .bead-DB-0766 { --bead: hsl(80, 53%, 57%); --bead-hi: hsl(80, 53%, 79%); }
+[data-code="DB-0768"], .bead-DB-0768 { --bead: hsl(215, 29%, 55%); --bead-hi: hsl(215, 29%, 77%); }
+[data-code="DB-1051"], .bead-DB-1051 { --bead: hsl(22, 31%, 39%); --bead-hi: hsl(22, 31%, 61%); }
+[data-code="DB-1261"], .bead-DB-1261 { --bead: hsl(22, 45%, 52%); --bead-hi: hsl(22, 45%, 74%); }
+[data-code="DB-1262"], .bead-DB-1262 { --bead: hsl(350, 41%, 39%); --bead-hi: hsl(350, 41%, 61%); }
+[data-code="DB-1263"], .bead-DB-1263 { --bead: hsl(350, 29%, 89%); --bead-hi: hsl(350, 29%, 75%); }
+[data-code="DB-1266"], .bead-DB-1266 { --bead: hsl(120, 33%, 49%); --bead-hi: hsl(120, 33%, 71%); }
+[data-code="DB-1267"], .bead-DB-1267 { --bead: hsl(95, 25%, 47%); --bead-hi: hsl(95, 25%, 69%); }
+[data-code="DB-1268"], .bead-DB-1268 { --bead: hsl(182, 45%, 45%); --bead-hi: hsl(182, 45%, 67%); }
+[data-code="DB-1269"], .bead-DB-1269 { --bead: hsl(195, 53%, 55%); --bead-hi: hsl(195, 53%, 77%); }
+[data-code="DB-1271"], .bead-DB-1271 { --bead: hsl(210, 5%, 62%); --bead-hi: hsl(210, 5%, 84%); }
+[data-code="DB-1272"], .bead-DB-1272 { --bead: hsl(45, 57%, 57%); --bead-hi: hsl(45, 57%, 79%); }
+[data-code="DB-1582"], .bead-DB-1582 { --bead: hsl(35, 66%, 62%); --bead-hi: hsl(35, 66%, 84%); }
+[data-code="DB-1583"], .bead-DB-1583 { --bead: hsl(22, 66%, 62%); --bead-hi: hsl(22, 66%, 84%); }
+[data-code="DB-1586"], .bead-DB-1586 { --bead: hsl(185, 45%, 67%); --bead-hi: hsl(185, 45%, 89%); }
+[data-code="DB-1587"], .bead-DB-1587 { --bead: hsl(240, 45%, 75%); --bead-hi: hsl(240, 45%, 97%); }
+[data-code="DB-1588"], .bead-DB-1588 { --bead: hsl(225, 57%, 52%); --bead-hi: hsl(225, 57%, 74%); }
+
+/* Metallic — 6 */
+[data-code="DB-0001"], .bead-DB-0001 { --bead: hsl(210, 11%, 32%); --bead-hi: hsl(210, 11%, 54%); }
+[data-code="DB-0002"], .bead-DB-0002 { --bead: hsl(210, 7%, 25%); --bead-hi: hsl(210, 7%, 47%); }
+[data-code="DB-0003"], .bead-DB-0003 { --bead: hsl(210, 6%, 39%); --bead-hi: hsl(210, 6%, 61%); }
+[data-code="DB-0026"], .bead-DB-0026 { --bead: hsl(210, 8%, 49%); --bead-hi: hsl(210, 8%, 71%); }
+[data-code="DB-0031"], .bead-DB-0031 { --bead: hsl(45, 74%, 47%); --bead-hi: hsl(45, 74%, 69%); }
+[data-code="DB-1002"], .bead-DB-1002 { --bead: hsl(22, 42%, 19%); --bead-hi: hsl(22, 42%, 41%); }
+
+/* Luster — 47 */
+[data-code="DB-0005"], .bead-DB-0005 { --bead: hsl(210, 11%, 38%); --bead-hi: hsl(210, 11%, 60%); }
+[data-code="DB-0041"], .bead-DB-0041 { --bead: hsl(200, 27%, 95%); --bead-hi: hsl(200, 27%, 81%); }
+[data-code="DB-0047"], .bead-DB-0047 { --bead: hsl(215, 70%, 53%); --bead-hi: hsl(215, 70%, 75%); }
+[data-code="DB-0098"], .bead-DB-0098 { --bead: hsl(345, 43%, 65%); --bead-hi: hsl(345, 43%, 87%); }
+[data-code="DB-0099"], .bead-DB-0099 { --bead: hsl(32, 41%, 71%); --bead-hi: hsl(32, 41%, 93%); }
+[data-code="DB-0120"], .bead-DB-0120 { --bead: hsl(345, 59%, 31%); --bead-hi: hsl(345, 59%, 53%); }
+[data-code="DB-0131"], .bead-DB-0131 { --bead: hsl(210, 6%, 45%); --bead-hi: hsl(210, 6%, 67%); }
+[data-code="DB-0151"], .bead-DB-0151 { --bead: hsl(28, 86%, 58%); --bead-hi: hsl(28, 86%, 80%); }
+[data-code="DB-0152"], .bead-DB-0152 { --bead: hsl(130, 49%, 41%); --bead-hi: hsl(130, 49%, 63%); }
+[data-code="DB-0157"], .bead-DB-0157 { --bead: hsl(45, 49%, 93%); --bead-hi: hsl(45, 49%, 79%); }
+[data-code="DB-0158"], .bead-DB-0158 { --bead: hsl(345, 43%, 65%); --bead-hi: hsl(345, 43%, 87%); }
+[data-code="DB-0159"], .bead-DB-0159 { --bead: hsl(0, 76%, 48%); --bead-hi: hsl(0, 76%, 70%); }
+[data-code="DB-0160"], .bead-DB-0160 { --bead: hsl(50, 86%, 63%); --bead-hi: hsl(50, 86%, 85%); }
+[data-code="DB-0161"], .bead-DB-0161 { --bead: hsl(12, 70%, 63%); --bead-hi: hsl(12, 70%, 85%); }
+[data-code="DB-0162"], .bead-DB-0162 { --bead: hsl(340, 59%, 48%); --bead-hi: hsl(340, 59%, 70%); }
+[data-code="DB-0163"], .bead-DB-0163 { --bead: hsl(130, 49%, 41%); --bead-hi: hsl(130, 49%, 63%); }
+[data-code="DB-0164"], .bead-DB-0164 { --bead: hsl(200, 76%, 75%); --bead-hi: hsl(200, 76%, 97%); }
+[data-code="DB-0165"], .bead-DB-0165 { --bead: hsl(215, 70%, 53%); --bead-hi: hsl(215, 70%, 75%); }
+[data-code="DB-0166"], .bead-DB-0166 { --bead: hsl(180, 65%, 58%); --bead-hi: hsl(180, 65%, 80%); }
+[data-code="DB-0167"], .bead-DB-0167 { --bead: hsl(220, 59%, 68%); --bead-hi: hsl(220, 59%, 90%); }
+[data-code="DB-0168"], .bead-DB-0168 { --bead: hsl(210, 9%, 55%); --bead-hi: hsl(210, 9%, 77%); }
+[data-code="DB-0201"], .bead-DB-0201 { --bead: hsl(0, 0%, 97%); --bead-hi: hsl(0, 0%, 83%); }
+[data-code="DB-0214"], .bead-DB-0214 { --bead: hsl(345, 70%, 45%); --bead-hi: hsl(345, 70%, 67%); }
+[data-code="DB-1221"], .bead-DB-1221 { --bead: hsl(25, 27%, 48%); --bead-hi: hsl(25, 27%, 70%); }
+[data-code="DB-1223"], .bead-DB-1223 { --bead: hsl(350, 38%, 85%); --bead-hi: hsl(350, 38%, 71%); }
+[data-code="DB-1225"], .bead-DB-1225 { --bead: hsl(290, 22%, 68%); --bead-hi: hsl(290, 22%, 90%); }
+[data-code="DB-1226"], .bead-DB-1226 { --bead: hsl(100, 19%, 65%); --bead-hi: hsl(100, 19%, 87%); }
+[data-code="DB-1228"], .bead-DB-1228 { --bead: hsl(182, 59%, 41%); --bead-hi: hsl(182, 59%, 63%); }
+[data-code="DB-1231"], .bead-DB-1231 { --bead: hsl(210, 6%, 75%); --bead-hi: hsl(210, 6%, 97%); }
+[data-code="DB-1391"], .bead-DB-1391 { --bead: hsl(30, 49%, 48%); --bead-hi: hsl(30, 49%, 70%); }
+[data-code="DB-1392"], .bead-DB-1392 { --bead: hsl(25, 49%, 31%); --bead-hi: hsl(25, 49%, 53%); }
+[data-code="DB-1561"], .bead-DB-1561 { --bead: hsl(40, 49%, 81%); --bead-hi: hsl(40, 49%, 67%); }
+[data-code="DB-1562"], .bead-DB-1562 { --bead: hsl(35, 86%, 58%); --bead-hi: hsl(35, 86%, 80%); }
+[data-code="DB-1564"], .bead-DB-1564 { --bead: hsl(335, 54%, 43%); --bead-hi: hsl(335, 54%, 65%); }
+[data-code="DB-1565"], .bead-DB-1565 { --bead: hsl(320, 32%, 35%); --bead-hi: hsl(320, 32%, 57%); }
+[data-code="DB-1566"], .bead-DB-1566 { --bead: hsl(30, 16%, 58%); --bead-hi: hsl(30, 16%, 80%); }
+[data-code="DB-1568"], .bead-DB-1568 { --bead: hsl(240, 59%, 71%); --bead-hi: hsl(240, 59%, 93%); }
+[data-code="DB-1573"], .bead-DB-1573 { --bead: hsl(22, 86%, 58%); --bead-hi: hsl(22, 86%, 80%); }
+[data-code="DB-1578"], .bead-DB-1578 { --bead: hsl(220, 81%, 45%); --bead-hi: hsl(220, 81%, 67%); }
+[data-code="DB-1681"], .bead-DB-1681 { --bead: hsl(25, 27%, 48%); --bead-hi: hsl(25, 27%, 70%); }
+[data-code="DB-1683"], .bead-DB-1683 { --bead: hsl(22, 41%, 35%); --bead-hi: hsl(22, 41%, 57%); }
+[data-code="DB-1886"], .bead-DB-1886 { --bead: hsl(70, 65%, 58%); --bead-hi: hsl(70, 65%, 80%); }
+[data-code="DB-1888"], .bead-DB-1888 { --bead: hsl(85, 43%, 73%); --bead-hi: hsl(85, 43%, 95%); }
+[data-code="DB-1894"], .bead-DB-1894 { --bead: hsl(160, 32%, 35%); --bead-hi: hsl(160, 32%, 57%); }
+[data-code="DB-1895"], .bead-DB-1895 { --bead: hsl(215, 38%, 51%); --bead-hi: hsl(215, 38%, 73%); }
+[data-code="DB-1897"], .bead-DB-1897 { --bead: hsl(210, 15%, 48%); --bead-hi: hsl(210, 15%, 70%); }
+[data-code="DB-1900"], .bead-DB-1900 { --bead: hsl(45, 38%, 97%); --bead-hi: hsl(45, 38%, 83%); }
+
+/* Transparent — 21 */
+[data-code="DB-0141"], .bead-DB-0141 { --bead: hsla(200, 24%, 97%, 0.72); --bead-hi: hsla(200, 24%, 83%, 0.97); }
+[data-code="DB-0702"], .bead-DB-0702 { --bead: hsla(38, 71%, 62%, 0.72); --bead-hi: hsla(38, 71%, 84%, 0.97); }
+[data-code="DB-0703"], .bead-DB-0703 { --bead: hsla(28, 76%, 65%, 0.72); --bead-hi: hsla(28, 76%, 87%, 0.97); }
+[data-code="DB-0704"], .bead-DB-0704 { --bead: hsla(350, 62%, 55%, 0.72); --bead-hi: hsla(350, 62%, 77%, 0.97); }
+[data-code="DB-0705"], .bead-DB-0705 { --bead: hsla(140, 38%, 38%, 0.72); --bead-hi: hsla(140, 38%, 60%, 0.97); }
+[data-code="DB-0707"], .bead-DB-0707 { --bead: hsla(235, 52%, 40%, 0.72); --bead-hi: hsla(235, 52%, 62%, 0.97); }
+[data-code="DB-0709"], .bead-DB-0709 { --bead: hsla(25, 43%, 38%, 0.72); --bead-hi: hsla(25, 43%, 60%, 0.97); }
+[data-code="DB-0710"], .bead-DB-0710 { --bead: hsla(45, 62%, 55%, 0.72); --bead-hi: hsla(45, 62%, 77%, 0.97); }
+[data-code="DB-0712"], .bead-DB-0712 { --bead: hsla(85, 67%, 65%, 0.72); --bead-hi: hsla(85, 67%, 87%, 0.97); }
+[data-code="DB-1103"], .bead-DB-1103 { --bead: hsla(350, 33%, 92%, 0.72); --bead-hi: hsla(350, 33%, 78%, 0.97); }
+[data-code="DB-1105"], .bead-DB-1105 { --bead: hsla(285, 38%, 50%, 0.72); --bead-hi: hsla(285, 38%, 72%, 0.97); }
+[data-code="DB-1106"], .bead-DB-1106 { --bead: hsla(120, 38%, 52%, 0.72); --bead-hi: hsla(120, 38%, 74%, 0.97); }
+[data-code="DB-1108"], .bead-DB-1108 { --bead: hsla(182, 52%, 48%, 0.72); --bead-hi: hsla(182, 52%, 70%, 0.97); }
+[data-code="DB-1109"], .bead-DB-1109 { --bead: hsla(195, 62%, 58%, 0.72); --bead-hi: hsla(195, 62%, 80%, 0.97); }
+[data-code="DB-1110"], .bead-DB-1110 { --bead: hsla(220, 71%, 52%, 0.72); --bead-hi: hsla(220, 71%, 74%, 0.97); }
+[data-code="DB-1111"], .bead-DB-1111 { --bead: hsla(210, 6%, 65%, 0.72); --bead-hi: hsla(210, 6%, 87%, 0.97); }
+[data-code="TR-11-1"], .bead-TR-11-1 { --bead: hsla(200, 24%, 97%, 0.72); --bead-hi: hsla(200, 24%, 83%, 0.97); }
+[data-code="TR-11-3"], .bead-TR-11-3 { --bead: hsla(185, 52%, 70%, 0.72); --bead-hi: hsla(185, 52%, 92%, 0.97); }
+[data-code="TR-11-5"], .bead-TR-11-5 { --bead: hsla(0, 67%, 55%, 0.72); --bead-hi: hsla(0, 67%, 77%, 0.97); }
+[data-code="TR-11-7"], .bead-TR-11-7 { --bead: hsla(130, 43%, 48%, 0.72); --bead-hi: hsla(130, 43%, 70%, 0.97); }
+[data-code="TR-11-8"], .bead-TR-11-8 { --bead: hsla(220, 71%, 52%, 0.72); --bead-hi: hsla(220, 71%, 74%, 0.97); }

@@ -79,6 +79,32 @@ Three details make the output stable rather than arbitrary:
 All 206 records in this dataset resolve on a known colour word; the fallback
 exists so that adding a colour to the JSON cannot produce an invisible card.
 
+### The palette is a stylesheet, not a runtime
+
+The resolver runs at build time. `scripts/build-colors-css.js` walks the 206
+records, calls `resolve()`, and writes one rule per colour code:
+
+```css
+[data-code="DB-2132"], .bead-DB-2132 { --bead: hsl(210, 30%, 52%); --bead-hi: hsl(210, 30%, 74%); }
+```
+
+Three consequences worth the extra file:
+
+- **The page ships no colour logic.** `src/app.js` never computes a colour; it
+  writes `data-code` onto the card and the cascade does the rest. Colour survives
+  a JS error, and the palette is usable in static markup.
+- **The values are inspectable.** Open the stylesheet and read what `DB-2132`
+  costs in CSS. No console, no breakpoint.
+- **Drift is caught, not assumed.** The script refuses to write when the rule
+  count and the record count disagree, and `--check` exits non-zero if the sheet
+  is stale. Both are one line in CI.
+
+The near-white case is the reason `--bead-hi` is not simply "base plus 22%".
+White and ivory clamp at 97% lightness, so a lighter highlight has nowhere to go
+and the bead flattens into a disc. When the highlight would exceed the ceiling,
+the pair inverts: base stays near-white and the "highlight" becomes a shaded rim
+at 83%. Same two variables, opposite direction, and the sphere survives.
+
 ## Surface treatment per finish
 
 The finish does not change the hue much. It changes *how the surface answers

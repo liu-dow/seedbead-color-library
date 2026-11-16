@@ -52,14 +52,13 @@
     var card = document.createElement('article');
     card.className = 'card';
     card.setAttribute('data-finish', record.finish);
-
-    var tone = window.BeadColorResolver.resolve(record.name, record.finish);
+    // Colour comes from assets/bead-colors.css, matched on the code. Nothing
+    // here computes a colour, so the palette also works without JavaScript.
+    card.setAttribute('data-code', record.code);
 
     var swatch = document.createElement('div');
     swatch.className = 'swatch';
     swatch.setAttribute('aria-hidden', 'true');
-    swatch.style.setProperty('--bead', tone.base);
-    swatch.style.setProperty('--bead-hi', tone.light);
     card.appendChild(swatch);
 
     // The name is the link to the colour's own page; the code stays plain so
