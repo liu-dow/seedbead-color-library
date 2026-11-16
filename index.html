@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bead Colour Library — data and rendering study</title>
+  <meta name="description" content="A dependency-free reference renderer for the bead colour chart at seedbeadpattern.com/colors: 206 colours, five finishes, one JSON file.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">MIYUKI Delica 11/0 &middot; TOHO Round 11/0</p>
+    <h1>Bead colour library</h1>
+    <p class="lede">
+      Two hundred and six colours across five finishes, rendered from a single JSON
+      dataset. Search by name or code, filter by catalogue and finish, and watch the
+      sections reorganise themselves.
+    </p>
+  </header>
+
+  <div class="controls" role="search">
+    <label class="field">
+      <span>Search</span>
+      <input id="query" type="search" placeholder="Name or code, e.g. DB-0200" autocomplete="off">
+    </label>
+    <label class="field">
+      <span>Catalogue</span>
+      <select id="catalogue">
+        <option value="">All catalogues</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Finish</span>
+      <select id="finish">
+        <option value="">All finishes</option>
+      </select>
+    </label>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+
+  <main id="chart"></main>
+
+  <footer class="site-footer">
+    <p>
+      Screen colours are approximate; choose physical beads by brand, size and code.
+      Swatches in this demo are synthesised from colour names and are not official
+      MIYUKI or TOHO colour measurements.
+    </p>
+    <p>
+      Codes, names and finish grouping reference the public chart at
+      <a href="https://seedbeadpattern.com/colors">seedbeadpattern.com/colors</a>.
+      Not affiliated with either manufacturer or with that site.
+    </p>
+  </footer>
+
+  <script src="src/color-resolver.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
