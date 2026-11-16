@@ -52,13 +52,14 @@
     var card = document.createElement('article');
     card.className = 'card';
     card.setAttribute('data-finish', record.finish);
-    // Colour comes from assets/bead-colors.css, matched on the code. Nothing
-    // here computes a colour, so the palette also works without JavaScript.
-    card.setAttribute('data-code', record.code);
 
     var swatch = document.createElement('div');
     swatch.className = 'swatch';
     swatch.setAttribute('aria-hidden', 'true');
+    // The code goes on the swatch itself, not the card: the palette rule sets
+    // the custom properties on the matched element, and a declaration on an
+    // element always beats a value inherited from its parent.
+    swatch.setAttribute('data-code', record.code);
     card.appendChild(swatch);
 
     // The name is the link to the colour's own page; the code stays plain so

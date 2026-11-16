@@ -110,6 +110,11 @@ body {
   appearance: none;
 }
 
+/* Wide enough that the example code in the placeholder never truncates. */
+.field input {
+  min-width: 268px;
+}
+
 .field input:focus-visible,
 .field select:focus-visible {
   outline: 2px solid var(--accent);
@@ -156,6 +161,11 @@ body {
 /* --- card ------------------------------------------------------------------ */
 
 .card {
+  /* Fallback only: assets/bead-colors.css sets both properties on the swatch
+     itself, per colour code. Declared here (the parent) so the swatch has no
+     declaration of its own to out-rank the palette. */
+  --bead: hsl(210, 6%, 82%);
+  --bead-hi: hsl(210, 6%, 94%);
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -221,11 +231,7 @@ body {
 
 /* --- swatch ---------------------------------------------------------------- */
 
-/* Defaults keep an unknown code visible as neutral glass instead of an empty
-   box; assets/bead-colors.css overrides both properties per colour code. */
 .swatch {
-  --bead: hsl(210, 6%, 82%);
-  --bead-hi: hsl(210, 6%, 94%);
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -253,12 +259,14 @@ body {
     0 1px 1px rgba(255, 255, 255, 0.55);
 }
 
-/* Matte: no specular highlight, flatter shade, cooler surface. */
+/* Matte: etched glass has no specular highlight at all. Flat fill, shading only
+   at the very edge — removing the gradient is what sells it, not dimming it. */
 .card[data-finish="matte"] .swatch {
-  background: radial-gradient(circle at 48% 44%, var(--bead-hi), var(--bead) 82%);
+  background: var(--bead);
   box-shadow:
-    inset 0 -4px 10px rgba(0, 0, 0, 0.1),
-    0 1px 2px rgba(0, 0, 0, 0.08);
+    inset 0 -3px 9px rgba(0, 0, 0, 0.13),
+    inset 0 3px 7px rgba(255, 255, 255, 0.16),
+    0 1px 2px rgba(0, 0, 0, 0.06);
 }
 
 .card[data-finish="matte"] .swatch::after {

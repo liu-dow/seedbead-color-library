@@ -105,6 +105,14 @@ and the bead flattens into a disc. When the highlight would exceed the ceiling,
 the pair inverts: base stays near-white and the "highlight" becomes a shaded rim
 at 83%. Same two variables, opposite direction, and the sphere survives.
 
+One cascade detail is load-bearing: `data-code` goes on the **swatch**, not on the
+card. A custom property declared on an element always beats the same property
+inherited from its parent, regardless of specificity — so a `--bead` fallback on
+`.swatch` plus `data-code` on the card pins every bead to the fallback and the
+palette silently never applies. The fallback therefore lives on `.card`, one
+level up, where the swatch's own declaration can win. This is exactly the class
+of bug that renders a plausible-looking page where every bead is the same grey.
+
 ## Surface treatment per finish
 
 The finish does not change the hue much. It changes *how the surface answers
